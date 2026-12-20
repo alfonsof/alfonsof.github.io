@@ -1,7 +1,12 @@
-# alfonsof GitHub Page
+# alfonsof.github.io
 
-This repo contains the GitHub Page for @alfonsof.
+Personal website and portfolio of Alfonso Fernandez-Barandiaran ([@alfonsof](https://github.com/alfonsof)), hosted on GitHub Pages.
 
-URL: https://alfonsof.github.io/
+**Live site:** [https://alfonsof.github.io](https://alfonsof.github.io/)
 
-Technologies used: HTML5, CSS, JavaScript and Bootstrap 5
+## Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript
+- Bootstrap 5
